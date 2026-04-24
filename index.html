@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Simple Website</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+    }
+
+    header {
+      background: #2c3e50;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #34495e;
+    }
+
+    nav a {
+      color: white;
+      padding: 14px 20px;
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      background: #1abc9c;
+    }
+
+    .hero {
+      height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(to right, #1abc9c, #3498db);
+      color: white;
+      text-align: center;
+    }
+
+    .container {
+      padding: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #2c3e50;
+      color: white;
+      margin-top: 20px;
+    }
+
+    button {
+      padding: 10px 15px;
+      border: none;
+      background: #1abc9c;
+      color: white;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Welcome to My Website</h1>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section class="hero">
+    <div>
+      <h2>Build Something Amazing</h2>
+      <p>Simple HTML, CSS, and JavaScript website</p>
+      <button onclick="showMessage()">Click Me</button>
+    </div>
+  </section>
+
+  <section class="container">
+    <div class="card">
+      <h3>Web Design</h3>
+      <p>Modern and clean designs for your business.</p>
+    </div>
+    <div class="card">
+      <h3>Development</h3>
+      <p>Fast and responsive websites built with care.</p>
+    </div>
+    <div class="card">
+      <h3>SEO</h3>
+      <p>Improve your visibility on search engines.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 My Simple Website</p>
+  </footer>
+
+  <script>
+    function showMessage() {
+      alert("Hello! You clicked the button 🚀");
+    }
+  </script>
+
+</body>
+</html>
+</body>
+</html>
